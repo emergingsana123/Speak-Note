@@ -4,10 +4,10 @@ Real-time, on-device voice transcription for Android. No internet required — a
 
 <p align="left">
   <a href="../../releases/latest/download/app-release.apk">
-    <img src="https://img.shields.io/badge/Download%20APK-Latest-brightgreen?style=for-the-badge&logo=android" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download%20Latest%20APK-brightgreen?style=for-the-badge&logo=android" alt="Download APK" />
   </a>
   <a href="https://github.com/emergingsana123/Speak-Note/actions/workflows/release-apk.yml">
-    <img src="https://github.com/emergingsana123/Speak-Note/actions/workflows/release-apk.yml/badge.svg" alt="APK Release Workflow" />
+    <img src="https://github.com/emergingsana123/Speak-Note/actions/workflows/release-apk.yml/badge.svg" alt="APK Release Status" />
   </a>
 </p>
 
@@ -37,8 +37,8 @@ Real-time, on-device voice transcription for Android. No internet required — a
 
 ## Install APK
 
-1. Download **[Latest app-release.apk](../../releases/latest/download/app-release.apk)**
-2. Open the file on your Android device
+1. Use the **Download Latest APK** button above
+2. Open the downloaded file on your Android device
 3. Tap **Install** (enable "Install from unknown sources" if prompted)
 
 Requires Android 7.0+ (API 24)
