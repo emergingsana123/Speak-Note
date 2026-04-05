@@ -3,8 +3,8 @@
 Real-time, on-device voice transcription for Android. No internet required — audio never leaves your phone.
 
 <p align="left">
-  <a href="https://github.com/emergingsana123/Speak-Note/releases/download/v1.0.0/app-release.apk">
-    <img src="https://img.shields.io/badge/Download%20APK-v1.0.0-brightgreen?style=for-the-badge&logo=android" alt="Download APK" />
+  <a href="../../releases/latest/download/app-release.apk">
+    <img src="https://img.shields.io/badge/Download%20APK-Latest-brightgreen?style=for-the-badge&logo=android" alt="Download APK" />
   </a>
 </p>
 
@@ -34,7 +34,7 @@ Real-time, on-device voice transcription for Android. No internet required — a
 
 ## Install APK
 
-1. Download **[Speak&Note-v1.0.0.apk](https://github.com/emergingsana123/Speak-Note/releases/download/v1.0.0/app-release.apk)**
+1. Download **[Latest app-release.apk](../../releases/latest/download/app-release.apk)**
 2. Open the file on your Android device
 3. Tap **Install** (enable "Install from unknown sources" if prompted)
 
@@ -74,3 +74,21 @@ npx react-native start
 # Terminal 2
 npx react-native run-android
 ```
+
+---
+
+## GitHub APK Releases
+
+APK publishing is automated with GitHub Actions.
+
+1. Push this project to the repository
+2. Create a version tag and push it, for example:
+
+```sh
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+3. The workflow builds `app-release.apk` and attaches it to the GitHub Release
+
+After the first release, the download button above always points to the latest APK.
