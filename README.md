@@ -6,9 +6,6 @@ Real-time, on-device voice transcription for Android. No internet required — a
   <a href="../../releases/latest/download/app-release.apk">
     <img src="https://img.shields.io/badge/Download%20Latest%20APK-brightgreen?style=for-the-badge&logo=android" alt="Download APK" />
   </a>
-  <a href="https://github.com/emergingsana123/Speak-Note/actions/workflows/release-apk.yml">
-    <img src="https://github.com/emergingsana123/Speak-Note/actions/workflows/release-apk.yml/badge.svg" alt="APK Release Status" />
-  </a>
 </p>
 
 ---
