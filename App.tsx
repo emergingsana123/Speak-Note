@@ -33,18 +33,18 @@ const STOP_TIMEOUT_MS = 6000;
 
 // ── Palette ───────────────────────────────────────────────────────────────────
 const C = {
-  bg:          '#FAF7F2',
+  bg:          '#F3F8FF',
   surface:     '#FFFFFF',
-  border:      '#EDE8E0',
-  text:        '#1A1612',
-  text2:       '#9B8E85',
-  text3:       '#C5B9B0',
-  accent:      '#C8502A',
-  accentLight: '#F5EAE4',
-  recordIdle:  '#C8502A',
-  recordActive:'#B91C1C',
-  chipBg:      '#F0EBE4',
-  success:     '#3D8B5E',
+  border:      '#DDE8F5',
+  text:        '#10233D',
+  text2:       '#5E7896',
+  text3:       '#98AFC8',
+  accent:      '#1F6FEB',
+  accentLight: '#E8F1FF',
+  recordIdle:  '#1F6FEB',
+  recordActive:'#1454B8',
+  chipBg:      '#EAF2FD',
+  success:     '#1E9AA6',
 };
 
 const LANGUAGES = [
