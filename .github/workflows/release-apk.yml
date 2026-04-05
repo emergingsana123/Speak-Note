@@ -41,6 +41,9 @@ jobs:
           mkdir -p assets
           test -f assets/ggml-tiny-q5_1.bin || curl -L "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny-q5_1.bin" -o assets/ggml-tiny-q5_1.bin
 
+      - name: Make gradlew executable
+        run: chmod +x android/gradlew
+
       - name: Build release APK
         run: |
           cd android
